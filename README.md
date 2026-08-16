@@ -2,11 +2,13 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning+Engineer;PyTorch+%7C+Computer+Vision+%26+NLP+Pipelines;Full-Stack+Web+Architect+(Django+%2B+React);Embedded+Systems+%26+VHDL+Digital+Design" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Electrical+Engineering+(Electronics)+Student+%40+AUT;AI+%26+Deep+Learning+Engineer;PyTorch+%7C+Computer+Vision+%26+NLP+Pipelines;Full-Stack+Web+Architect+(Django+%2B+React);Embedded+Systems+%26+VHDL+Digital+Design" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/University-Amirkabir%20University%20of%20Technology%20(Tehran%20Polytechnic)-003366?style=for-the-badge&logo=academic&logoColor=white" alt="AUT" />
+  <img src="https://img.shields.io/badge/Major-Electrical%20Engineering%20(Electronics)-blueviolet?style=for-the-badge" alt="Electronics" />
   <a href="mailto:parsaPB.84@gmail.com">
     <img src="https://img.shields.io/badge/Email-parsaPB.84%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -45,12 +47,12 @@
 
 ## 💡 About Me
 
-I am a passionate software & hardware engineer focusing on **Deep Learning, Full-Stack Intelligent Applications, and Low-Level Hardware Systems**. My work ranges from architecting neural network inference pipelines to building real-time web services and designing synthesizable digital arithmetic circuits.
+I am an **Electrical Engineering (Electronics) student at Amirkabir University of Technology (Tehran Polytechnic)** with a strong passion for developing intelligent systems that merge state-of-the-art AI models with efficient hardware and scalable web architectures.
 
 - 🧠 **Deep Learning & Computer Vision**: Multimodal neural networks, ensemble architectures (ResNet, EfficientNet, MobileNet), frame-by-frame video inference, out-of-distribution (OOD) testing, and production model optimization in PyTorch.
 - 💬 **Natural Language Processing (NLP)**: Recurrent neural architectures (LSTM / GRU), sequence modeling, custom embedding pipelines, and ablation analysis.
 - 🌐 **Scalable Web Systems**: Real-time asynchronous backends using Django REST Framework & Django Channels (WebSockets), integrated with modern React frontends.
-- ⚡ **Digital Hardware & Microcontrollers**: Synthesizable VHDL design (IEEE 754 Floating Point Units) and bare-metal ATmega32 firmware with event-driven scheduling and low-power sleep modes.
+- ⚡ **Electronics & Digital Systems**: Synthesizable VHDL design (IEEE 754 Floating Point Units) and bare-metal ATmega32 firmware with event-driven scheduling and low-power sleep modes.
 
 ---
 
