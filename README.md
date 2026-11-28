@@ -18,42 +18,14 @@
 
 ## Current Roles &amp; Affiliations
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <table>
-        <tr>
-          <td width="64" align="center" valign="middle">
-            <a href="https://farazcomm.com/">
-              <img src="./assets/logos/faraz.png" width="52" height="52" alt="Faraz Communications" />
-            </a>
-          </td>
-          <td valign="middle">
-            <b>Software Specialist</b><br/>
-            <a href="https://farazcomm.com/">Faraz Communications</a><br/>
-            <sub>Cross-platform software engineering, performance benchmarking, and validation for real-time RF/signal and mapping systems.</sub>
-          </td>
-        </tr>
-      </table>
-    </td>
-    <td width="50%" valign="top">
-      <table>
-        <tr>
-          <td width="64" align="center" valign="middle">
-            <a href="https://aut.ac.ir/">
-              <img src="./assets/logos/aut.png" width="52" height="52" alt="Amirkabir University of Technology" />
-            </a>
-          </td>
-          <td valign="middle">
-            <b>B.Sc. Electrical Engineering (Electronics)</b><br/>
-            <a href="https://aut.ac.ir/">Amirkabir University of Technology (AUT)</a><br/>
-            <sub>Tehran Polytechnic — digital hardware design (VHDL), bare-metal AVR systems, and applied machine learning.</sub>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://farazcomm.com/">
+    <img src="./assets/role-faraz.svg" width="49%" alt="Software Specialist at Faraz Communications" />
+  </a>
+  <a href="https://ee.aut.ac.ir/">
+    <img src="./assets/role-aut.svg" width="49%" alt="B.Sc. Electrical Engineering (Electronics) at Amirkabir University of Technology" />
+  </a>
+</p>
 
 <br/>
 
