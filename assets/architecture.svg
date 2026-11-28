@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img" aria-label="Engineering Architecture Blueprint: Silicon to Full-Stack">
+  <defs>
+    <linearGradient id="arch-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="261" rx="12" fill="url(#arch-bg)" stroke="#1f2937" />
+
+  <!-- Header -->
+  <text x="26" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#22d3ee" letter-spacing="1.1">SYSTEMS ARCHITECTURE</text>
+  <text x="814" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">SILICON  -&gt;  SIGNALS  -&gt;  MODELS  -&gt;  INTERFACE</text>
+  <line x1="26" y1="44" x2="814" y2="44" stroke="#1f2937" stroke-width="1" />
+
+  <!-- Tier 1: Silicon & Hardware -->
+  <rect x="26" y="58" width="180" height="176" rx="9" fill="#111827" stroke="#1f2937" />
+  <rect x="26" y="58" width="180" height="3" rx="1.5" fill="#f59e0b" />
+  <text x="40" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#fbbf24">01 · SILICON &amp; FIRMWARE</text>
+  <text x="40" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Hardware &amp; Bare-Metal</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">
+    <rect x="40" y="118" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="50" y="134">VHDL · IEEE 754 FPU</text>
+    <rect x="40" y="148" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="50" y="164">ATmega32 · AVR ASM</text>
+    <rect x="40" y="178" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="50" y="194">Xilinx ISE · Proteus</text>
+  </g>
+  <text x="40" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b">RTL synthesis, Timer1 ISRs</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 210 146 L 222 146" stroke="#f59e0b" stroke-width="1.6" />
+  <polygon points="222,142 228,146 222,150" fill="#f59e0b" />
+
+  <!-- Tier 2: Real-Time Systems & Signals -->
+  <rect x="230" y="58" width="180" height="176" rx="9" fill="#111827" stroke="#1f2937" />
+  <rect x="230" y="58" width="180" height="3" rx="1.5" fill="#06b6d4" />
+  <text x="244" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#22d3ee">02 · SYSTEMS &amp; SIGNALS</text>
+  <text x="244" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Runtime &amp; Validation</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">
+    <rect x="244" y="118" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="254" y="134">C / C++ · Linux</text>
+    <rect x="244" y="148" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="254" y="164">RF &amp; Mapping Systems</text>
+    <rect x="244" y="178" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="254" y="194">Perf Benchmarking</text>
+  </g>
+  <text x="244" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b">Cross-platform QA, timing</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 414 146 L 426 146" stroke="#22d3ee" stroke-width="1.6" />
+  <polygon points="426,142 432,146 426,150" fill="#22d3ee" />
+
+  <!-- Tier 3: AI & Deep Learning -->
+  <rect x="434" y="58" width="180" height="176" rx="9" fill="#111827" stroke="#1f2937" />
+  <rect x="434" y="58" width="180" height="3" rx="1.5" fill="#f59e0b" />
+  <text x="448" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#fbbf24">03 · AI &amp; DEEP LEARNING</text>
+  <text x="448" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Vision &amp; Sequence Models</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">
+    <rect x="448" y="118" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="458" y="134">PyTorch · NumPy</text>
+    <rect x="448" y="148" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="458" y="164">ResNet + SE · CNNs</text>
+    <rect x="448" y="178" width="152" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="458" y="194">LSTM / GRU · OOD</text>
+  </g>
+  <text x="448" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b">Ensembles, pruning, ablation</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 618 146 L 630 146" stroke="#f59e0b" stroke-width="1.6" />
+  <polygon points="630,142 636,146 630,150" fill="#f59e0b" />
+
+  <!-- Tier 4: Full-Stack Applications -->
+  <rect x="638" y="58" width="176" height="176" rx="9" fill="#111827" stroke="#1f2937" />
+  <rect x="638" y="58" width="176" height="3" rx="1.5" fill="#06b6d4" />
+  <text x="652" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#22d3ee">04 · FULL-STACK APPS</text>
+  <text x="652" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">APIs &amp; Interfaces</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#cbd5e1">
+    <rect x="652" y="118" width="148" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="662" y="134">Django REST · WS</text>
+    <rect x="652" y="148" width="148" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="662" y="164">React · TypeScript</text>
+    <rect x="652" y="178" width="148" height="24" rx="4" fill="#0d1117" stroke="#1f2937" />
+    <text x="662" y="194">Ant Design · Docker</text>
+  </g>
+  <text x="652" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748b">Async inference, media UI</text>
+</svg>

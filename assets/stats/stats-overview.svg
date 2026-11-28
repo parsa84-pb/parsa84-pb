@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="224" viewBox="0 0 412 224" role="img" aria-label="GitHub Stats Overview">
+  <defs>
+    <linearGradient id="ov-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 600 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+    .label { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .value { font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .footer { font: 400 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; }
+  </style>
+  <rect x="0.5" y="0.5" width="411" height="223" rx="12" fill="#0d1117" stroke="#1f2937" />
+  <rect x="0.5" y="0.5" width="411" height="3" rx="1.5" fill="url(#ov-bar)" />
+  <text x="24" y="34" class="title">GitHub Overview</text>
+  <text x="388" y="34" text-anchor="end" class="footer">public + private</text>
+  <line x1="24" y1="48" x2="388" y2="48" stroke="#1f2937" stroke-width="1" />
+  <circle cx="26" cy="74" r="2.5" fill="#22d3ee" opacity="0.85" /><text x="38" y="78" class="label">Contributions (2019–2026)</text><text x="388" y="78" text-anchor="end" class="value" fill="#22d3ee">541</text><circle cx="26" cy="100" r="2.5" fill="#fbbf24" opacity="0.85" /><text x="38" y="104" class="label">Contributions (2026)</text><text x="388" y="104" text-anchor="end" class="value" fill="#fbbf24">454</text><circle cx="26" cy="126" r="2.5" fill="#22d3ee" opacity="0.85" /><text x="38" y="130" class="label">Current / Longest Streak</text><text x="388" y="130" text-anchor="end" class="value" fill="#22d3ee">1d / 9d</text><circle cx="26" cy="152" r="2.5" fill="#f8fafc" opacity="0.85" /><text x="38" y="156" class="label">Repositories (non-fork)</text><text x="388" y="156" text-anchor="end" class="value" fill="#f8fafc">21</text><circle cx="26" cy="178" r="2.5" fill="#f8fafc" opacity="0.85" /><text x="38" y="182" class="label">Stars Earned / PRs</text><text x="388" y="182" text-anchor="end" class="value" fill="#f8fafc">9 / 0</text>
+  <text x="388" y="210" text-anchor="end" class="footer">updated 2026-11-28 UTC</text>
+</svg>

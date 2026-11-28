@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Parsa Bisheh - Electrical Engineering and Software Systems">
+  <defs>
+    <linearGradient id="bg-obs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="55%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.65" />
+    </linearGradient>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#1f2937" />
+    </pattern>
+    <style>
+      .pulse-dot { animation: pulse 2.8s ease-in-out infinite; transform-origin: 46px 35px; }
+      .wave-1 { stroke-dasharray: 12 6; animation: drift 9s linear infinite; }
+      .wave-2 { stroke-dasharray: 240 40; animation: drift2 12s linear infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes drift {
+        to { stroke-dashoffset: -108; }
+      }
+      @keyframes drift2 {
+        to { stroke-dashoffset: -280; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="175" rx="12" fill="url(#bg-obs)" stroke="#1f2937" />
+  <rect x="1" y="1" width="838" height="174" rx="12" fill="url(#dot-grid)" opacity="0.85" />
+  <rect x="0.5" y="0.5" width="839" height="3.5" rx="2" fill="url(#accent-bar)" />
+
+  <!-- Subtle RF / Signal Oscilloscope Motif on Right -->
+  <g opacity="0.9">
+    <path class="wave-1" d="M 540 88 C 565 44, 585 44, 610 88 C 635 132, 655 132, 680 88 C 705 44, 725 44, 750 88 C 775 132, 795 132, 816 88" fill="none" stroke="#06b6d4" stroke-width="1.4" opacity="0.35" />
+    <path class="wave-2" d="M 520 88 C 548 60, 568 116, 596 88 C 624 60, 644 116, 672 88 C 700 60, 720 116, 748 88 C 776 60, 796 116, 818 88" fill="none" stroke="url(#wave-grad)" stroke-width="2" />
+    <line x1="520" y1="88" x2="818" y2="88" stroke="#1f2937" stroke-width="1" />
+    <circle cx="672" cy="88" r="3" fill="#f59e0b" opacity="0.85" />
+    <circle cx="748" cy="88" r="2.5" fill="#22d3ee" opacity="0.85" />
+  </g>
+
+  <!-- Status Pill -->
+  <rect x="34" y="24" width="186" height="22" rx="11" fill="#111827" stroke="#1f2937" />
+  <circle class="pulse-dot" cx="46" cy="35" r="3.5" fill="#22d3ee" />
+  <text x="57" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">PARSA BISHEH · @parsa84-pb</text>
+
+  <!-- Name & Identity -->
+  <text x="34" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" fill="#f8fafc">Parsa Bisheh</text>
+  <text x="34" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#cbd5e1">Electrical Engineering (Electronics) @ AUT  ·  Software Specialist @ Faraz Communications</text>
+
+  <!-- Domain Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">
+    <rect x="34" y="128" width="132" height="26" rx="6" fill="#164e63" fill-opacity="0.35" stroke="#06b6d4" stroke-opacity="0.45" />
+    <text x="100" y="145" text-anchor="middle" fill="#22d3ee">PyTorch · CV / NLP</text>
+
+    <rect x="176" y="128" width="124" height="26" rx="6" fill="#78350f" fill-opacity="0.3" stroke="#f59e0b" stroke-opacity="0.45" />
+    <text x="238" y="145" text-anchor="middle" fill="#fbbf24">Django + React</text>
+
+    <rect x="310" y="128" width="142" height="26" rx="6" fill="#164e63" fill-opacity="0.35" stroke="#06b6d4" stroke-opacity="0.45" />
+    <text x="381" y="145" text-anchor="middle" fill="#22d3ee">VHDL · ATmega32 AVR</text>
+
+    <rect x="462" y="128" width="152" height="26" rx="6" fill="#78350f" fill-opacity="0.3" stroke="#f59e0b" stroke-opacity="0.45" />
+    <text x="538" y="145" text-anchor="middle" fill="#fbbf24">Real-Time RF / Linux</text>
+  </g>
+</svg>
