@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-label="parsa84-pb GitHub overview and language breakdown">
+  <style>
+    .title { font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .label { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .value { font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+    .muted-mono { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
+    .footer { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="217" rx="6" fill="#0d1117" stroke="#30363d" />
+  <text x="24" y="34" class="title">GitHub Activity</text>
+  <text x="360" y="34" text-anchor="end" class="footer">public + private</text>
+  <line x1="24" y1="46" x2="360" y2="46" stroke="#30363d" stroke-width="1" />
+  <text x="24" y="74" class="label">Contributions (2019–2026)</text><text x="360" y="74" text-anchor="end" class="value">539</text><text x="24" y="100" class="label">Contributions (2026)</text><text x="360" y="100" text-anchor="end" class="value">452</text><text x="24" y="126" class="label">Repositories (non-fork)</text><text x="360" y="126" text-anchor="end" class="value">21</text><text x="24" y="152" class="label">Stars Earned</text><text x="360" y="152" text-anchor="end" class="value">9</text><text x="24" y="178" class="label">Active Days (52w)</text><text x="360" y="178" text-anchor="end" class="value">57</text>
+
+  <line x1="385" y1="22" x2="385" y2="196" stroke="#30363d" stroke-width="1" />
+
+  <text x="410" y="34" class="title">Code Languages</text>
+  <text x="816" y="34" text-anchor="end" class="footer">capped 100 KB/repo · excl. notebooks/markup</text>
+  <clipPath id="bar-clip">
+    <rect x="410" y="62" width="406" height="10" rx="5" />
+  </clipPath>
+  <g clip-path="url(#bar-clip)">
+    <rect x="410" y="62" width="406" height="10" fill="#21262d" />
+    <rect x="410.00" y="62" width="136.81" height="10" fill="#f1e05a" /><rect x="546.81" y="62" width="130.88" height="10" fill="#3572A5" /><rect x="677.68" y="62" width="67.19" height="10" fill="#555555" /><rect x="744.87" y="62" width="41.34" height="10" fill="#3178c6" /><rect x="786.21" y="62" width="14.04" height="10" fill="#6E4C13" /><rect x="800.25" y="62" width="12.84" height="10" fill="#adb2cb" /><rect x="813.09" y="62" width="2.91" height="10" fill="#8b949e" />
+  </g>
+  <circle cx="415" cy="92" r="4.5" fill="#f1e05a" /><text x="426" y="96" class="label">JavaScript</text><text x="600" y="96" text-anchor="end" class="muted-mono">33.7%</text><circle cx="621" cy="92" r="4.5" fill="#3572A5" /><text x="632" y="96" class="label">Python</text><text x="806" y="96" text-anchor="end" class="muted-mono">32.2%</text><circle cx="415" cy="116" r="4.5" fill="#555555" /><text x="426" y="120" class="label">C</text><text x="600" y="120" text-anchor="end" class="muted-mono">16.5%</text><circle cx="621" cy="116" r="4.5" fill="#3178c6" /><text x="632" y="120" class="label">TypeScript</text><text x="806" y="120" text-anchor="end" class="muted-mono">10.2%</text><circle cx="415" cy="140" r="4.5" fill="#6E4C13" /><text x="426" y="144" class="label">Assembly</text><text x="600" y="144" text-anchor="end" class="muted-mono">3.5%</text><circle cx="621" cy="140" r="4.5" fill="#adb2cb" /><text x="632" y="144" class="label">VHDL</text><text x="806" y="144" text-anchor="end" class="muted-mono">3.2%</text><circle cx="415" cy="164" r="4.5" fill="#8b949e" /><text x="426" y="168" class="label">Other</text><text x="600" y="168" text-anchor="end" class="muted-mono">0.7%</text>
+  <text x="816" y="202" text-anchor="end" class="footer">Updated 2026-11-28 UTC</text>
+</svg>
