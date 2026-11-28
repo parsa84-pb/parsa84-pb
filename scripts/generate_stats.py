@@ -32,35 +32,37 @@ LANG_CAP_BYTES = 100_000
 
 THEMES = {
     "light": {
-        "bg": "#ffffff",
-        "border": "#d0d7de",
-        "title": "#1f2328",
-        "text": "#1f2328",
-        "muted": "#656d76",
-        "accent": "#0969da",
-        "track": "#eaeef2",
+        "bg": "#f8fafc",
+        "border": "#cbd5e1",
+        "title": "#0f172a",
+        "text": "#1e293b",
+        "muted": "#64748b",
+        "accent": "#0284c7",
+        "accent2": "#38bdf8",
+        "track": "#e2e8f0",
         "levels": {
-            "NONE": "#ebedf0",
-            "FIRST_QUARTILE": "#9be9a8",
-            "SECOND_QUARTILE": "#40c463",
-            "THIRD_QUARTILE": "#30a14e",
-            "FOURTH_QUARTILE": "#216e39",
+            "NONE": "#e2e8f0",
+            "FIRST_QUARTILE": "#bae6fd",
+            "SECOND_QUARTILE": "#38bdf8",
+            "THIRD_QUARTILE": "#0284c7",
+            "FOURTH_QUARTILE": "#0369a1",
         },
     },
     "dark": {
-        "bg": "#0d1117",
-        "border": "#30363d",
-        "title": "#e6edf3",
-        "text": "#e6edf3",
-        "muted": "#8b949e",
-        "accent": "#58a6ff",
-        "track": "#21262d",
+        "bg": "#0f172a",
+        "border": "#1e293b",
+        "title": "#f8fafc",
+        "text": "#cbd5e1",
+        "muted": "#94a3b8",
+        "accent": "#38bdf8",
+        "accent2": "#818cf8",
+        "track": "#1e293b",
         "levels": {
-            "NONE": "#161b22",
-            "FIRST_QUARTILE": "#0e4429",
-            "SECOND_QUARTILE": "#006d32",
-            "THIRD_QUARTILE": "#26a641",
-            "FOURTH_QUARTILE": "#39d353",
+            "NONE": "#1e293b",
+            "FIRST_QUARTILE": "#0c4a6e",
+            "SECOND_QUARTILE": "#0284c7",
+            "THIRD_QUARTILE": "#38bdf8",
+            "FOURTH_QUARTILE": "#7dd3fc",
         },
     },
 }
@@ -313,7 +315,8 @@ def render_stats_svg(m: dict, theme_name: str) -> str:
     .muted-mono {{ font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: {t["muted"]}; }}
     .footer {{ font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: {t["muted"]}; }}
   </style>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="{t["bg"]}" stroke="{t["border"]}" />
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="8" fill="{t["bg"]}" stroke="{t["border"]}" />
+  <rect x="0.5" y="0.5" width="{w - 1}" height="3" rx="1.5" fill="{t["accent"]}" />
   <text x="24" y="34" class="title">GitHub Activity</text>
   <text x="360" y="34" text-anchor="end" class="footer">{html.escape(scope_note)}</text>
   <line x1="24" y1="46" x2="360" y2="46" stroke="{t["border"]}" stroke-width="1" />
@@ -390,8 +393,9 @@ def render_activity_svg(m: dict, theme_name: str) -> str:
     .title {{ font: 600 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: {t["title"]}; }}
     .footer {{ font: 400 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: {t["muted"]}; }}
   </style>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="{t["bg"]}" stroke="{t["border"]}" />
-  <text x="30" y="25" class="title">{m["rolling_52w_contribs"]:,} contributions in the last 52 weeks</text>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="8" fill="{t["bg"]}" stroke="{t["border"]}" />
+  <rect x="0.5" y="0.5" width="{w - 1}" height="3" rx="1.5" fill="{t["accent"]}" />
+  <text x="30" y="27" class="title">{m["rolling_52w_contribs"]:,} contributions in the last 52 weeks</text>
   <text x="806" y="25" text-anchor="end" class="footer">{m["active_days_52w"]} active days</text>
   {''.join(month_labels)}
   {''.join(cells)}

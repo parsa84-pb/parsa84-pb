@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-label="Parsa - Electrical Engineering, AI, Full-Stack and Embedded Systems">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111c33" />
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.7" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="147" rx="10" fill="url(#bg-dark)" stroke="#1e293b" />
+  <rect x="1" y="1" width="838" height="146" rx="10" fill="url(#grid-dark)" />
+  <rect x="0.5" y="0.5" width="839" height="4" rx="2" fill="url(#accent-dark)" />
+
+  <text x="36" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">Parsa</text>
+  <text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#94a3b8">Electrical Engineering (Electronics) @ Amirkabir University of Technology</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">
+    <rect x="36" y="100" width="164" height="26" rx="5" fill="#0c2a44" stroke="#1d4ed8" stroke-opacity="0.45" />
+    <text x="118" y="117" text-anchor="middle" fill="#38bdf8">PyTorch · CV &amp; NLP</text>
+
+    <rect x="210" y="100" width="144" height="26" rx="5" fill="#0c2a44" stroke="#1d4ed8" stroke-opacity="0.45" />
+    <text x="282" y="117" text-anchor="middle" fill="#38bdf8">Django + React</text>
+
+    <rect x="364" y="100" width="166" height="26" rx="5" fill="#0c2a44" stroke="#1d4ed8" stroke-opacity="0.45" />
+    <text x="447" y="117" text-anchor="middle" fill="#38bdf8">VHDL · ATmega32 AVR</text>
+  </g>
+</svg>

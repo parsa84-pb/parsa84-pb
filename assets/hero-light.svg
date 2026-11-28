@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-label="Parsa - Electrical Engineering, AI, Full-Stack and Embedded Systems">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#eff6ff" />
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#cbd5e1" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="147" rx="10" fill="url(#bg-light)" stroke="#cbd5e1" />
+  <rect x="1" y="1" width="838" height="146" rx="10" fill="url(#grid-light)" />
+  <rect x="0.5" y="0.5" width="839" height="4" rx="2" fill="url(#accent-light)" />
+
+  <text x="36" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Parsa</text>
+  <text x="36" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#334155">Electrical Engineering (Electronics) @ Amirkabir University of Technology</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">
+    <rect x="36" y="100" width="164" height="26" rx="5" fill="#e0f2fe" stroke="#bae6fd" />
+    <text x="118" y="117" text-anchor="middle" fill="#0369a1">PyTorch · CV &amp; NLP</text>
+
+    <rect x="210" y="100" width="144" height="26" rx="5" fill="#e0f2fe" stroke="#bae6fd" />
+    <text x="282" y="117" text-anchor="middle" fill="#0369a1">Django + React</text>
+
+    <rect x="364" y="100" width="166" height="26" rx="5" fill="#e0f2fe" stroke="#bae6fd" />
+    <text x="447" y="117" text-anchor="middle" fill="#0369a1">VHDL · ATmega32 AVR</text>
+  </g>
+</svg>
