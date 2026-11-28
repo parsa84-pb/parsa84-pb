@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="https://farazcomm.com/">
-    <img src="./assets/role-faraz.svg" width="49%" alt="Software Specialist at Faraz Communications" />
+    <img src="./assets/role-faraz.svg" width="48.5%" alt="Software Specialist at Faraz Communications" />
   </a>
   <a href="https://ee.aut.ac.ir/">
-    <img src="./assets/role-aut.svg" width="49%" alt="B.Sc. Electrical Engineering (Electronics) at Amirkabir University of Technology" />
+    <img src="./assets/role-aut.svg" width="48.5%" alt="B.Sc. Electrical Engineering (Electronics) at Amirkabir University of Technology" />
   </a>
 </p>
 
@@ -193,8 +193,8 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img src="./assets/stats/stats-overview.svg" alt="GitHub Stats Overview" width="49%" />
-  <img src="./assets/stats/top-languages.svg" alt="Engineering Languages" width="49%" />
+  <img src="./assets/stats/stats-overview.svg" alt="GitHub Stats Overview" width="48.5%" />
+  <img src="./assets/stats/top-languages.svg" alt="Engineering Languages" width="48.5%" />
 </p>
 
 <p align="center">
