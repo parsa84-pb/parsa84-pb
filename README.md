@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Parsa Bisheh — Electrical Engineering @ AUT · Software Specialist @ Faraz Communications" width="100%" />
+  <img src="./assets/header.svg" alt="Parsa Bishe — Electrical Engineering @ AUT · Software Specialist @ Faraz Communications" width="100%" />
 </p>
 
 <p align="center">
