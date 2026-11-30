@@ -2,7 +2,12 @@ name: Update GitHub Stats
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/stats/**"
   workflow_dispatch:
 
 permissions:
@@ -10,6 +15,7 @@ permissions:
 
 jobs:
   update-stats:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository

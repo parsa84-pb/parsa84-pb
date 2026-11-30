@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Email-parsaPB.84%40gmail.com-06B6D4?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=22D3EE" alt="Email" />
   </a>
   <a href="https://github.com/parsa84-pb?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-11%20Public-F59E0B?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FBBF24" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-12%20Public-F59E0B?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=FBBF24" alt="Repositories" />
   </a>
   <a href="https://farazcomm.com/">
     <img src="https://img.shields.io/badge/Faraz%20Comm-Software%20Specialist-06B6D4?style=for-the-badge&labelColor=0D1117" alt="Faraz Communications" />

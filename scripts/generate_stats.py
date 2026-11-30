@@ -222,7 +222,7 @@ def fetch_metrics(token: str) -> dict:
     repos = user["repositories"]["nodes"]
     total_stars = sum(r["stargazerCount"] for r in repos)
     repo_count = user["repositories"]["totalCount"]
-    has_private_access = any(r["isPrivate"] for r in repos) or all_time_restricted > 0
+    has_private_access = any(r["isPrivate"] for r in repos)
 
     lang_bytes: dict[str, int] = {}
     lang_colors: dict[str, str] = {}
